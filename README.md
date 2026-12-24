@@ -40,7 +40,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | 2027 KBCM Investment Banking Summer Analyst - Charlotte, NC | Charlotte | 2027 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs) |
+| *Members only* | 2027 Investment Banking Summer Analyst - Charlotte, NC | Charlotte | 2027 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs) |
 | *Members only* | Associate, Project Finance Group, Latin America | New York | None required | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=investment-banking&utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs) |
 | *Members only* | Fixed Income Division - Municipal Securities - Analyst - Syndicate-Client Financing (New Y | New York | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=investment-banking&utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs) |
 | DC Advisory | 2027 Investment Banking Summer Associate (Washington DC) | Washington | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/dc-advisory-2027-investment-banking-summer-associate-washington-dc-f9ca372?utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs) |
