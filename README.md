@@ -32,7 +32,7 @@ Jump to: [Full-time and 0-2 years (42)](#full-time-and-0-2-years-42) · [Summer 
 
 **Closest lists:** [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**[What GPA do you need for investment banking?](https://www.bellavego.com/answers/investment-banking-gpa-requirements?utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.answer)** For summer 2028 investment banking internships, 3 employers state a minimum GPA in the postings we have read: Financial Technology Partners (3.7), Solomon Partners (3.5) and HSBC (3.2).
+**[What GPA do you need for investment banking?](https://www.bellavego.com/answers/investment-banking-gpa-requirements?utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.answer)** As of December 31, 2026, for summer 2028 investment banking internships, 3 employers state a minimum GPA in the postings we have read: Financial Technology Partners (3.7), Solomon Partners (3.5) and HSBC (3.2).
 
 **263 open postings from 57 employers on our board** (257 different jobs; some are posted once per office).
 
