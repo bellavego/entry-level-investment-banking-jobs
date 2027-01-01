@@ -30,15 +30,9 @@ Jump to: [Full-time and 0-2 years (42)](#full-time-and-0-2-years-42) · [Summer 
 
 **Closest lists:** [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**[What GPA do you need for investment banking?](https://www.bellavego.com/answers/investment-banking-gpa-requirements?utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.answer)** As of December 31, 2026, for summer 2028 investment banking internships, 3 employers state a minimum GPA in the postings we have read: Financial Technology Partners (3.7), Solomon Partners (3.5) and HSBC (3.2).
-
-**263 open postings from 57 employers on our board** (257 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** BMO Capital Markets (27), Stifel (18), Guggenheim Securities (13), Piper Sandler (13), Houlihan Lokey (11), Lazard (11). 155 postings state pay and 47 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/entry-level-investment-banking-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**[What GPA do you need for investment banking?](https://www.bellavego.com/answers/investment-banking-gpa-requirements?utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.answer)** As of December 31, 2026, for summer 2028 investment banking internships, 3 employers state a minimum GPA in the postings we have read: Financial Technology Partners (3.7), Solomon Partners (3.5) and HSBC (3.2).
 
 ## More closing dates
 
@@ -338,6 +332,14 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Investment Banking Analyst / Industrials | New York, NY | 1+ yr | [Opens Jan 1](https://www.bellavego.com/finance/entry-level/investment-banking?utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=69a020c&utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.locked-trial) |
 | 2028 Capital Markets Advisory Summer Analyst - NY | New York, NY | Summer 2028 | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=f449fcc&utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.locked-trial) |
 | 2027 Corporate Summer Internship Program- Corporate Banking | Boston, MA | Summer 2027 | [Opens Jan 1](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b772395&utm_source=github&utm_medium=list&utm_campaign=entry-level-investment-banking-jobs&utm_content=entry-level-investment-banking-jobs.locked-trial) |
+
+## This list in numbers
+
+**263 open postings from 57 employers on our board** (257 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** BMO Capital Markets (27), Stifel (18), Guggenheim Securities (13), Piper Sandler (13), Houlihan Lokey (11), Lazard (11). 155 postings state pay and 47 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/entry-level-investment-banking-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
